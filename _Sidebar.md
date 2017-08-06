@@ -1,7 +1,7 @@
 * **Guides**
 	* [Getting Started](https://github.com/RavinduL/LocalNotifications/wiki/Guide:-Getting-Started)
-	* [Creating your own notification](#)
-	* [Creating an app-wide LocalNotificationManager](#)
+	* [Creating Your Own Notification](#)
+	* [Creating an App-Wide LocalNotificationManager](#)
 * **Notifications**
 	* [SimpleNotification](#)
 * **Documentation**
