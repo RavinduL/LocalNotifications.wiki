@@ -1,5 +1,3 @@
-# Getting Started
-
 This library enables display and management of in-app notifications in Universal Windows projects.
 
 Unlike [toast notifications](https://docs.microsoft.com/en-us/windows/uwp/controls-and-patterns/tiles-badges-notifications) that are managed by Windows, local notifications are managed by your application, and therefore will not appear in the Action Center.
