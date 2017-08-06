@@ -10,3 +10,4 @@
 	* [LocalNotificationManager](https://github.com/RavinduL/LocalNotifications/wiki/Documentation:-LocalNotificationManager)
 	* [LocalNotificationState](https://github.com/RavinduL/LocalNotifications/wiki/Documentation:-LocalNotificationState)
 	* [LocalNotificationStateChangedEventArgs](https://github.com/RavinduL/LocalNotifications/wiki/Documentation:-LocalNotificationStateChangedEventArgs)
+* [Contributing](https://github.com/RavinduL/LocalNotifications/blob/master/CONTRIBUTING.md)
