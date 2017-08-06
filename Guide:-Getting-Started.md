@@ -10,7 +10,7 @@ The suggested method of installing the library is to obtain it via [NuGet](https
 
 Alternatively, you could clone [the repository](https://github.com/RavinduL/LocalNotifications) and reference the project located at `src/RavinduL.LocalNotifications/RavinduL.LocalNotifications.csproj` project from within yours.
 
-## Demonstrative application
+## Demonstrative Application
 
 An application that demonstrates some of the features of the library is included in the repository, whose project is located at `src/RavinduL.LocalNotifications.Demo/RavinduL.LocalNotifications.Demo.csproj`. To run it,
 
