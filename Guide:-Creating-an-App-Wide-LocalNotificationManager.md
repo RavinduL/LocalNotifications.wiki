@@ -77,4 +77,4 @@ sealed partial class App : Application
 		// ...
 ```
 
-Note that [`App.xaml.cs` of the demonstrative application](#) contains the same implementation. 
+Note that [`App.xaml.cs` of the demonstrative application](https://github.com/RavinduL/LocalNotifications/blob/master/src/RavinduL.LocalNotifications.Demo/App.xaml.cs) contains the same implementation. 
