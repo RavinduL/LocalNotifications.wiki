@@ -25,16 +25,20 @@ This section contains instructions on showing local notifications in the context
 
 **Step 1: Create a Grid to be assigned to a `LocalNotificationManager`.**
 
-	<Grid x:Name="NotificationGrid" />
+```XML
+<Grid x:Name="NotificationGrid" />
+```
 
 The grid should ideally be sized to fill the entire screen. In order to ensure that notifications appear above other elements on the page, define the grid towards the bottom of the XAML file (thereby positioning it above the elements defined physically above it in the markup). For example,
 
-	<Page ...>
-		<Grid Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
-			<!-- Elements *overlapped by* NotificationGrid (and thereby, local notifications) go above this comment -->
-			<Grid x:Name="NotificationGrid" />
-		</Grid>
-	</Page>
+```XML
+<Page ...>
+	<Grid Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+		<!-- Elements *overlapped by* NotificationGrid (and thereby, local notifications) go above this comment -->
+		<Grid x:Name="NotificationGrid" />
+	</Grid>
+</Page>
+```
 
 Make sure not to assign it a `Background` (not even 'Transparent') to ensure interactivity with elements that it overlaps.
 
@@ -42,34 +46,37 @@ Make sure not to assign it a `Background` (not even 'Transparent') to ensure int
 
 In the code-behind of the page, create a new instance of the `LocalNotificationManager` class, passing the newly created grid to its constructor.
 
-	using RavinduL.LocalNotifications;
-	using RavinduL.LocalNotifications.Notifications;
+```C#
+using RavinduL.LocalNotifications;
+using RavinduL.LocalNotifications.Notifications;
 
-	public sealed partial class MainPage : Page
+public sealed partial class MainPage : Page
+{
+	private LocalNotificationManager manager;
+
+	public MainPage()
 	{
-		private LocalNotificationManager manager;
-
-		public MainPage()
-		{
-			InitializeComponent();
-			Loaded += MainPage_Loaded;
-		}
-
-		private void MainPage_Loaded(object sender, RoutedEventArgs e)
-		{
-			manager = new LocalNotificationManager(NotificationGrid);
-		}
+		InitializeComponent();
+		Loaded += MainPage_Loaded;
 	}
+
+	private void MainPage_Loaded(object sender, RoutedEventArgs e)
+	{
+		manager = new LocalNotificationManager(NotificationGrid);
+	}
+}
+```
 
 **Step 3: Display a local notification via the manager.**
 
 Create a local notification by instantiating a class within the `RavinduL.LocalNotifications.Notifications` namespace (in this case, the [`SimpleNotification`](#)), show it using the `LocalNotificationManager.Show` instance method.
 
-	manager.Show(new SimpleNotification
-	{
-		TimeSpan = TimeSpan.FromSeconds(3),
-		Text = "Notification text",
-		Glyph = "\uE006",
-		Action = async () => await new MessageDialog("Notification tapped.").ShowAsync(),
-	});
-
+```C#
+manager.Show(new SimpleNotification
+{
+	TimeSpan = TimeSpan.FromSeconds(3),
+	Text = "Notification text",
+	Glyph = "\uE006",
+	Action = async () => await new MessageDialog("Notification tapped.").ShowAsync(),
+});
+```
