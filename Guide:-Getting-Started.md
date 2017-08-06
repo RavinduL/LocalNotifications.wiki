@@ -19,6 +19,8 @@ An application that demonstrates some of the features of the library is included
 3. Ensure that the 'Build' and 'Deploy' options are checked for both projects via the Configuration Manager.
 4. Run the application using <kbd>Ctrl</kbd> + <kbd>F5</kbd>.
 
+Click [here](https://github.com/RavinduL/LocalNotifications/tree/master/src/RavinduL.LocalNotifications.Demo) to browse its source.
+
 ## Usage
 
 This section contains instructions on showing local notifications in the context of a Page.
@@ -69,7 +71,7 @@ public sealed partial class MainPage : Page
 
 **Step 3: Display a local notification via the manager.**
 
-Create a local notification by instantiating a class within the `RavinduL.LocalNotifications.Notifications` namespace (in this case, the [`SimpleNotification`](#)), show it using the `LocalNotificationManager.Show` instance method.
+Create a local notification by instantiating a class within the `RavinduL.LocalNotifications.Notifications` namespace (in this case, the [`SimpleNotification`](https://github.com/RavinduL/LocalNotifications/wiki/Notifications:-SimpleNotification)), show it using the `LocalNotificationManager.Show` instance method.
 
 ```C#
 manager.Show(new SimpleNotification
