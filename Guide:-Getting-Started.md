@@ -44,7 +44,7 @@ The grid should ideally be sized to fill the entire screen. In order to ensure t
 
 Make sure not to assign it a `Background` (not even 'Transparent') to ensure interactivity with elements that it overlaps.
 
-**Step 2: Create a `LocalNotificationManager` and assign the newly created Grid to it`.**
+**Step 2: Create a `LocalNotificationManager` and assign the newly created Grid to it.**
 
 In the code-behind of the page, create a new instance of the `LocalNotificationManager` class, passing the newly created grid to its constructor.
 
