@@ -38,6 +38,7 @@ if (rootGrid == null)
 {
 	rootGrid = new Grid();
 	rootFrame = new Frame();
+
 	var notificationGrid = new Grid();
 	
 	manager = new LocalNotificationManager(notificationGrid);
