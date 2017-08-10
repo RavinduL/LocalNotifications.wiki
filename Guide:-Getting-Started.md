@@ -59,6 +59,8 @@ public sealed partial class MainPage : Page
 	public MainPage()
 	{
 		InitializeComponent();
+
+		// This event can be subscribed to via XAML, as <Page ... Loaded="MainPage_Loaded" ...
 		Loaded += MainPage_Loaded;
 	}
 
