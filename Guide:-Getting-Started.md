@@ -12,6 +12,8 @@ Alternatively, you could clone [the repository](https://github.com/RavinduL/Loca
 
 ## Demonstrative Application
 
+![Demonstrative application](https://github.com/RavinduL/LocalNotifications/raw/master/images/demo.gif)
+
 An application that demonstrates some of the features of the library is included in the repository, whose project is located at `src/RavinduL.LocalNotifications.Demo/RavinduL.LocalNotifications.Demo.csproj`. To run it,
 
 1. Open the Visual Studio solution located at `src/RavinduL.LocalNotifications.sln`. 
