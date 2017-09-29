@@ -10,19 +10,6 @@ The suggested method of installing the library is to obtain it via [NuGet](https
 
 Alternatively, you could clone [the repository](https://github.com/RavinduL/LocalNotifications) and include the project located at `src/RavinduL.LocalNotifications/RavinduL.LocalNotifications.csproj` project from within yours, or build the aforementioned project and reference the assembly. 
 
-## Demonstrative Application
-
-![Demonstrative application](https://github.com/RavinduL/LocalNotifications/raw/master/images/demo.gif)
-
-An application that demonstrates some of the features of the library is included in the repository, whose project is located at `src/RavinduL.LocalNotifications.Demo/RavinduL.LocalNotifications.Demo.csproj`. To run it,
-
-1. Open the Visual Studio solution located at `src/RavinduL.LocalNotifications.sln`. 
-2. Set the `RavinduL.LocalNotifications.Demo` project as the startup project via the Solution Explorer.
-3. Ensure that the 'Build' and 'Deploy' options are checked for both projects via the Configuration Manager.
-4. Run the application using <kbd>Ctrl</kbd> + <kbd>F5</kbd>.
-
-Click [here](https://github.com/RavinduL/LocalNotifications/tree/master/src/RavinduL.LocalNotifications.Demo) to browse its source.
-
 ## Usage
 
 This section contains instructions on showing local notifications in the context of a Page.
