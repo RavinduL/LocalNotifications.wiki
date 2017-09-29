@@ -5,3 +5,4 @@
 * **Notifications**
 	* [SimpleNotification](https://github.com/RavinduL/LocalNotifications/wiki/Notifications:-SimpleNotification)
 * [Contributing](https://github.com/RavinduL/LocalNotifications/blob/master/CONTRIBUTING.md)
+* [Changelog](https://github.com/RavinduL/LocalNotifications/wiki/Changelog)
