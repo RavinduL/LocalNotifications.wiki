@@ -12,8 +12,6 @@ Alternatively, you could clone [the repository](https://github.com/RavinduL/Loca
 
 ## Usage
 
-This section contains instructions on showing local notifications in the context of a Page.
-
 **Step 1: Create a Grid to be assigned to a `LocalNotificationManager`.**
 
 ```XML
