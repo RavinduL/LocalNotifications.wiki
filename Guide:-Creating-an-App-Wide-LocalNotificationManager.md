@@ -1,4 +1,4 @@
-This guide is about instantiating a `LocalNotificationManager` that is accessible, and able to display notifications throughout your Universal Windows application. [`App.xaml.cs` of the demonstrative application](https://github.com/RavinduL/LocalNotifications/blob/master/src/RavinduL.LocalNotifications.Demo/App.xaml.cs) contains the same implementation.
+This guide on how to instantiate a `LocalNotificationManager` that is accessible, and able to display notifications throughout your Universal Windows application. [`App.xaml.cs` of the demonstrative application](https://github.com/RavinduL/LocalNotifications/blob/master/src/RavinduL.LocalNotifications.Demo/App.xaml.cs) contains the same implementation.
 
 The code being modified is that of a new blank Universal Windows application within Visual Studio, with comments and irrelavant lines of code redacted for brevity.
 
